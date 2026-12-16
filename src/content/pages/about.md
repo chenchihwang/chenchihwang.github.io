@@ -1,6 +1,6 @@
 ---
 title: About
-description: AI/ML enthusiast, Dreamer, and now blogger I guess ...
+description: token spender, code writer, bike rider, tab hoarder, short form content hater...
 published: 2023-07-22
 updated: 2026-01-01
 pinned: true
@@ -38,4 +38,4 @@ pinned: true
       - Canada, Australia
   - Chess
   - Meeting new people
-  - Taking naps !! 
+  - Taking naps !!

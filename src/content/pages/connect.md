@@ -2,14 +2,17 @@
 title: Connect
 description: Feel free to DM, email, or stalk me using any one of the services listed below
 published: 2023-07-24
-updated: 2026-08-29
+updated: 2026-08-31
 ---
 
 Email
 : chentreehwang@gmail.com
 
 Substack
-: [cchwang](https://substack.com/@cchwang?utm_source=share&utm_medium=android&r=3o991k)
+: [cchwang](https://substack.com/@cchwang)
+
+Curius
+: [chen-chi-hwang](https://curius.app/chen-chi-hwang)
 
 GitHub
 : [chenchihwang](https://github.com/chenchihwang)

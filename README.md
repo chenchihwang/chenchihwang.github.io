@@ -1,8 +1,21 @@
-# chenchi.blog
+# Chen-Chi Hwang's personal website
 
-- Framework: Astro
-- Deployment: Github Pages
-- Styling: Tailwind CSS
+The source for [chenchihwang.github.io](https://chenchihwang.github.io), a personal journal and portfolio site.
 
-All inspiration taken from Alex Carpenter and his personal website.
-Website not for commercial purposes, simply meant to be used as a journal blog and portfolio showcase
+## Stack
+
+- [Astro](https://astro.build/)
+- [Tailwind CSS](https://tailwindcss.com/)
+
+## Local development
+
+```sh
+npm install
+npm run dev
+```
+
+Build the production site with:
+
+```sh
+npm run build
+```
